@@ -60,7 +60,7 @@ CodexPool CN 面向中文用户和 macOS 本地使用场景，主要改动包括
 
 - 公开下载 CodexPool CN 的 DMG 安装包
 - 保存每个版本的 `.sha256` 校验文件
-- 为未来软件内“检查更新”提供公开 Release 源
+- 为软件内“检查更新”提供公开 Release 源
 
 这个仓库不会用于：
 
@@ -69,6 +69,24 @@ CodexPool CN 面向中文用户和 macOS 本地使用场景，主要改动包括
 - 存放 OAuth token
 - 存放本地数据库
 - 存放测试数据
+
+## 维护发布规则
+
+CodexPool CN 是软件内更新使用的公开 Release 源。每次私有源码仓库发布新版本后，必须同步在本仓库创建同版本 Release。
+
+固定规则：
+
+1. 私有源码仓库 `hmg9909/CodexPool` 发布 `vX.Y.Z`。
+2. 本仓库 `hmg9909/codexpool-cn` 也必须发布同一个 `vX.Y.Z`。
+3. 两边上传同一份 `CodexPool-X.Y.Z.dmg` 和 `CodexPool-X.Y.Z.dmg.sha256`。
+4. 本仓库的最新版本必须设为 Latest。
+5. 发布后必须在本机 CodexPool 里通过“检查更新”从本仓库拉取更新，确认公开下载链路有效。
+6. 更新验证时必须确认本机账号目录和 Codex 登录态没有被修改：
+
+```text
+~/Library/Application Support/CodexPool/accounts
+~/.codex/auth.json
+```
 
 ## 历史版本
 
