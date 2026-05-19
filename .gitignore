@@ -1,0 +1,11 @@
+*.dmg
+*.zip
+*.tar.gz
+*.sha256
+*.app/
+*.log
+.DS_Store
+node_modules/
+dist/
+data/
+accounts/
